@@ -1,0 +1,51 @@
+{
+  "name": "capsolver-nodejs",
+  "version": "1.0.0",
+  "description": "Official Node.js SDK for Capsolver API - Multi-captcha solving service supporting reCAPTCHA, GeeTest, Cloudflare and more",
+  "main": "lib/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "echo 'No linter configured yet'",
+    "example": "node examples/simple_test_runner.js",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "capsolver",
+    "captcha",
+    "recaptcha",
+    "geetest",
+    "cloudflare",
+    "turnstile",
+    "mtcaptcha",
+    "datadome",
+    "imperva",
+    "akamai",
+    "aws-waf",
+    "image-to-text",
+    "captcha-solver",
+    "anti-bot"
+  ],
+  "author": "Capsolver",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/capsolver/capsolver-nodejs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/capsolver/capsolver-nodejs/issues"
+  },
+  "homepage": "https://github.com/capsolver/capsolver-nodejs#readme",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "@jest/globals": "^29.7.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
